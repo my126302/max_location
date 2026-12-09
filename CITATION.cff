@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this reproduction code, please cite the manuscript."
+title: "Robust estimation of max-location models: reproduction code"
+type: software
+authors:
+  - given-names: Yun
+    family-names: Ma
+  - given-names: Pengkun
+    family-names: Yang
+preferred-citation:
+  type: unpublished
+  title: "Robust estimation of max-location models"
+  authors:
+    - given-names: Yun
+      family-names: Ma
+    - given-names: Pengkun
+      family-names: Yang
+  year: 2026
