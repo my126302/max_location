@@ -124,7 +124,3 @@ The implementation retains the finite integration grids and empirical test
 function evaluations used to generate the manuscript figures; it does not
 apply any additional sample trimming.
 
-## Citation
-
-Yun Ma and Pengkun Yang (2026), *Robust estimation of max-location models*.
-See [`CITATION.cff`](CITATION.cff) for machine-readable citation information.
