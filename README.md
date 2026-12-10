@@ -1,9 +1,6 @@
 # Robust estimation of max-location models
 
-Reproduction code for the manuscript by Yun Ma and Pengkun Yang, dated
-December 9, 2026. The repository contains the adaptive two-step GML estimator,
-the EM and method of moments baselines, and the simulations behind the
-manuscript's three experimental figures.
+Reproduction code for the paper "Robust estimation of max-location models" (https://arxiv.org/abs/2612.14577).
 
 ## Setup and exact figure reproduction
 
